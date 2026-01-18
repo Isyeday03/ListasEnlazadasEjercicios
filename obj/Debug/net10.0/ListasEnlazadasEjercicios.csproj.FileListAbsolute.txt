@@ -1,0 +1,14 @@
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\bin\Debug\net10.0\ListasEnlazadasEjercicios.exe
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\bin\Debug\net10.0\ListasEnlazadasEjercicios.deps.json
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\bin\Debug\net10.0\ListasEnlazadasEjercicios.runtimeconfig.json
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\bin\Debug\net10.0\ListasEnlazadasEjercicios.dll
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\bin\Debug\net10.0\ListasEnlazadasEjercicios.pdb
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.AssemblyInfoInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.AssemblyInfo.cs
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.csproj.CoreCompileInputs.cache
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.dll
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\refint\ListasEnlazadasEjercicios.dll
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.pdb
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ListasEnlazadasEjercicios.genruntimeconfig.cache
+C:\Users\USUARIO\Documents\proyecto c#\ListasEnlazadas\ListasEnlazadasEjercicios\obj\Debug\net10.0\ref\ListasEnlazadasEjercicios.dll
